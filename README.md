@@ -1,5 +1,17 @@
 # Ministero Internazionale Kabod Ticino Landing Page
 
+<p align="center">
+  <a href="https://kabod-church.vercel.app"><img src="https://img.shields.io/badge/%E2%96%B6%20Live%20demo-7C3AED?style=for-the-badge" alt="Live demo"></a>
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=white" alt="React">
+  <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite">
+  <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" alt="Bootstrap">
+  <img src="https://img.shields.io/badge/i18n-IT%20%7C%20EN-A855F7?style=for-the-badge" alt="i18n">
+  <img src="https://img.shields.io/badge/license-MIT-A855F7?style=for-the-badge" alt="license">
+</p>
+
+<p align="center"><img src="docs/screenshots/hero.png" alt="Kabod Ticino" width="820"></p>
+
+
 A bilingual landing page for Ministero Internazionale Kabod Ticino, built with React, Vite and Bootstrap.
 
 ## Overview
@@ -121,3 +133,15 @@ See `SECURITY.md` for vulnerability reporting.
 ## License
 
 MIT — see `LICENSE`.
+
+---
+
+<div align="center">
+
+**Built by [Kallebe Gallo](https://github.com/kallebesiqueira-dev)** · Full-Stack AI Engineer · co-founder of [CTRL Agency](https://ctrlagency.dev)
+
+If you find this project useful, please ⭐ **star the repo** and [**follow me on GitHub**](https://github.com/kallebesiqueira-dev) for more.
+
+[Portfolio](https://kallebegallo.ctrlagency.dev) · [LinkedIn](https://www.linkedin.com/in/kallebe-gallo-a55b01211) · [Email](mailto:kallebesiqueira@gmail.com)
+
+</div>
