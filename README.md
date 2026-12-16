@@ -130,6 +130,22 @@ The project is ready to deploy on Vercel with zero config — Vercel autodetects
 
 See `SECURITY.md` for vulnerability reporting.
 
+## 🧩 Architecture & UML
+
+> Diagrams written in [Mermaid](https://mermaid.js.org), derived from the code (schema and dependencies) and rendered natively by GitHub.
+
+### Architecture
+
+```mermaid
+flowchart LR
+    V([Visitor]) --> APP[React + Vite]
+    APP --> I18N[IT / EN content<br/>html lang sync]
+    APP --> SEC[Sections<br/>hero video · about · events · footer]
+    SEC --> BS[Bootstrap + icons]
+    APP -->|deploy| V[Vercel]
+```
+
+
 ## License
 
 MIT — see `LICENSE`.
