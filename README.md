@@ -130,6 +130,12 @@ The project is ready to deploy on Vercel with zero config — Vercel autodetects
 
 See `SECURITY.md` for vulnerability reporting.
 
+## 🌐 Live site
+
+<p align="center"><img src="docs/live-preview.jpg" alt="Current capture of https://kabod-church.vercel.app" width="900"></p>
+
+<p align="center"><sub>Current capture of https://kabod-church.vercel.app (12/2026)</sub></p>
+
 ## 🧩 Architecture & UML
 
 > Diagrams written in [Mermaid](https://mermaid.js.org), derived from the code (schema and dependencies) and rendered natively by GitHub.
